@@ -41,6 +41,7 @@ tiktok      @itsamanda.dev
 linkedin    linkedin.com/in/amandaweiler
 github      github.com/interludeebloom
 email       justhidden.interlude@gmail.com
+```
 
 
 <p align="center">
