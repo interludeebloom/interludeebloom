@@ -28,7 +28,9 @@
  |                                                                             |
  | stack:     Python, C#, AWS, Red Hat, Docker, GitHub                         |
  |                                                                             |
- | linkedin:  linkedin.com/in/amandaweiler                                     |
+ | instagram: @itsamanda.dev                                                   |
+ | tiktok:    @itsamanda.dev                                                   |
+ | linkedin:  Amanda Weiler (linkedin.com/in/amandaweiler)                     |
  | github:    github.com/interludeebloom                                       |
  | email:     amandaweiler.dev@gmail.com                                       |
  |                                                                             |
