@@ -15,12 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Gerar a animação em rosa e amarelo
+      - name: Gerar a animação em preto e branco
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/cobrinha.svg?color_snake=#ffd84d&color_dots=#2a1b2c,#5c2a4a,#a3477a,#ff5fa8,#ffa6d5&color_background=#1d1420
+            dist/cobrinha.svg?color_snake=#ffffff&color_dots=#161616,#444444,#777777,#aaaaaa,#e0e0e0&color_background=#000000
 
       - name: Publicar no branch output
         uses: crazy-max/ghaction-github-pages@v4

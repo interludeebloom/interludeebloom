@@ -1,32 +1,49 @@
+```
+                     ( cole seu desenho em ASCII aqui )
+
+
+interludeebloom@github:~$ whoami
+Estudante de Ciência da Computação, do Brasil.
+Adoro inovação, hackathons e a comunidade de tecnologia.
+Curto inteligência artificial, tecnologia e cloud.
+
+interludeebloom@github:~$ cat trabalho.txt
+> Embaixadora estudantil da AWS
+> Estagiária em DevOps, Cloud e Infra
+
+interludeebloom@github:~$ ls stack/
+python/   csharp/   aws/   redhat/   docker/   github/
+
+interludeebloom@github:~$ cat contato.txt
+instagram   @itsamanda.dev
+tiktok      @itsamanda.dev
+linkedin    linkedin.com/in/amandaweiler
+github      github.com/interludeebloom
+email       justhidden.interlude@gmail.com
+
+interludeebloom@github:~$ █
+```
+
 <p align="center">
-  <img src="sobre.svg" alt="Estudante de Ciência da Computação, do Brasil. Embaixadora estudantil da AWS e estagiária em DevOps, Cloud e Infra.">
+  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%23-000000?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/AWS-000000?style=flat-square" alt="AWS">
+  <img src="https://img.shields.io/badge/Red%20Hat-000000?style=flat-square&logo=redhat&logoColor=white" alt="Red Hat">
+  <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-<h3 align="center">🛠️ Stacks</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-ff8cc6?style=for-the-badge&logo=python&logoColor=1d1420" alt="Python">
-  <img src="https://img.shields.io/badge/C%23-ffd84d?style=for-the-badge&logo=dotnet&logoColor=1d1420" alt="C#">
-  <img src="https://img.shields.io/badge/AWS-ff8cc6?style=for-the-badge" alt="AWS">
-  <img src="https://img.shields.io/badge/Red%20Hat-ffd84d?style=for-the-badge&logo=redhat&logoColor=1d1420" alt="Red Hat">
-  <img src="https://img.shields.io/badge/Docker-ff8cc6?style=for-the-badge&logo=docker&logoColor=1d1420" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub-ffd84d?style=for-the-badge&logo=github&logoColor=1d1420" alt="GitHub">
-</p>
-
-<h3 align="center">🐍 Contribuições</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/interludeebloom/interludeebloom/output/cobrinha.svg" alt="Cobrinha comendo o gráfico de contribuições">
 </p>
 
-<h3 align="center">📊 Linguagens que mais uso</h3>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=interludeebloom&layout=donut&langs_count=6&hide_border=true&bg_color=1d1420&title_color=ffd84d&text_color=ffa6d5&custom_title=Linguagens" alt="Gráfico das linguagens que mais uso">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=interludeebloom&layout=compact&langs_count=6&hide_border=true&bg_color=000000&title_color=ffffff&text_color=ffffff&custom_title=$%20ls%20linguagens/" alt="Linguagens que mais uso">
 </p>
 
-<h3 align="center">💌 Redes</h3>
 <p align="center">
-  <a href="https://instagram.com/itsamanda.dev"><img src="https://img.shields.io/badge/Instagram-ffd84d?style=for-the-badge&logo=instagram&logoColor=1d1420" alt="Instagram"></a>
-  <a href="https://www.tiktok.com/@itsamanda.dev"><img src="https://img.shields.io/badge/TikTok-ff8cc6?style=for-the-badge&logo=tiktok&logoColor=1d1420" alt="TikTok"></a>
-  <a href="https://linkedin.com/in/amandaweiler"><img src="https://img.shields.io/badge/LinkedIn-ffd84d?style=for-the-badge&logo=linkedin&logoColor=1d1420" alt="LinkedIn"></a>
-  <a href="https://github.com/interludeebloom"><img src="https://img.shields.io/badge/GitHub-ff8cc6?style=for-the-badge&logo=github&logoColor=1d1420" alt="GitHub"></a>
-  <a href="mailto:justhidden.interlude@gmail.com"><img src="https://img.shields.io/badge/E--mail-ffd84d?style=for-the-badge&logo=gmail&logoColor=1d1420" alt="E-mail"></a>
+  <a href="https://instagram.com/itsamanda.dev"><img src="https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@itsamanda.dev"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="https://linkedin.com/in/amandaweiler"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:justhidden.interlude@gmail.com"><img src="https://img.shields.io/badge/E--mail-000000?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
