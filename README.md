@@ -22,27 +22,26 @@
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 
-interludeebloom@github:~$ whoami
+whoami
 Estudante de Ciência da Computação, do Brasil.
 Adoro inovação, hackathons e a comunidade de tecnologia.
 Curto inteligência artificial, tecnologia e cloud.
 
-interludeebloom@github:~$ cat trabalho.txt
+trabalho.txt
 > Embaixadora estudantil da AWS
 > Estagiária em DevOps, Cloud e Infra
+> Pesquisadora de Iniciação Científica PIBIC
 
-interludeebloom@github:~$ ls stack/
+stack/
 python/   csharp/   aws/   redhat/   docker/   github/
 
-interludeebloom@github:~$ cat contato.txt
+contato.txt
 instagram   @itsamanda.dev
 tiktok      @itsamanda.dev
 linkedin    linkedin.com/in/amandaweiler
 github      github.com/interludeebloom
 email       justhidden.interlude@gmail.com
 
-interludeebloom@github:~$ █
-```
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python">
