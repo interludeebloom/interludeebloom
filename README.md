@@ -36,8 +36,6 @@ contato.txt
 instagram   @itsamanda.dev
 tiktok      @itsamanda.dev
 linkedin    linkedin.com/in/amandaweiler
-github      github.com/interludeebloom
-email       justhidden.interlude@gmail.com
 ```
 
 
@@ -57,5 +55,4 @@ email       justhidden.interlude@gmail.com
   <a href="https://instagram.com/itsamanda.dev"><img src="https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.tiktok.com/@itsamanda.dev"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"></a>
   <a href="https://linkedin.com/in/amandaweiler"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:justhidden.interlude@gmail.com"><img src="https://img.shields.io/badge/E--mail-000000?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
