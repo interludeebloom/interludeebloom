@@ -40,7 +40,7 @@ linkedin    linkedin.com/in/amandaweiler
 
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,aws,redhat,docker,github&theme=dark" alt="Python, C#, AWS, Red Hat, Docker, GitHub">
+  <img src="https://skillicons.dev/icons?i=python,cs,js,react,aws,terraform,docker,linux,redhat,postgres,mysql,github&theme=dark&perline=12" alt="Python, C#, JavaScript, React, AWS, Terraform, Docker, Linux, Red Hat, PostgreSQL, MySQL, GitHub">
 </p>
 
 <p align="center">
