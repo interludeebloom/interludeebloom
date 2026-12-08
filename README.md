@@ -22,17 +22,17 @@
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 
-whoami
+About me:
 Estudante de Ciência da Computação, do Brasil.
 Adoro inovação, hackathons e a comunidade de tecnologia.
-Curto inteligência artificial, tecnologia e cloud.
+Curto DevOps, inteligência artificial e cloud.
 
-trabalho.txt
-> Embaixadora estudantil da AWS
-> Estagiária em DevOps, Cloud e Infra
-> Pesquisadora de Iniciação Científica PIBIC
+Work:
+@AWS Embaixadora estudantil
+@DURANIUM Estagiária em DevOps, Cloud e Infra
+@FAPDF Pesquisadora de Iniciação Científica PIBIC
 
-contato.txt
+Contato:
 instagram   @itsamanda.dev
 tiktok      @itsamanda.dev
 linkedin    linkedin.com/in/amandaweiler
