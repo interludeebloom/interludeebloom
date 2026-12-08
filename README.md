@@ -32,9 +32,6 @@ trabalho.txt
 > Estagiária em DevOps, Cloud e Infra
 > Pesquisadora de Iniciação Científica PIBIC
 
-stack/
-python/   csharp/   aws/   redhat/   docker/   github/
-
 contato.txt
 instagram   @itsamanda.dev
 tiktok      @itsamanda.dev
@@ -45,12 +42,7 @@ email       justhidden.interlude@gmail.com
 
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C%23-000000?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/AWS-000000?style=flat-square" alt="AWS">
-  <img src="https://img.shields.io/badge/Red%20Hat-000000?style=flat-square&logo=redhat&logoColor=white" alt="Red Hat">
-  <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://skillicons.dev/icons?i=python,cs,aws,redhat,docker,github&theme=dark" alt="Python, C#, AWS, Red Hat, Docker, GitHub">
 </p>
 
 <p align="center">
