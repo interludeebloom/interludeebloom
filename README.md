@@ -12,6 +12,16 @@
   <img src="https://img.shields.io/badge/GitHub-ffd84d?style=for-the-badge&logo=github&logoColor=1d1420" alt="GitHub">
 </p>
 
+<h3 align="center">🐍 Contribuições</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/interludeebloom/interludeebloom/output/cobrinha.svg" alt="Cobrinha comendo o gráfico de contribuições">
+</p>
+
+<h3 align="center">📊 Linguagens que mais uso</h3>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=interludeebloom&layout=donut&langs_count=6&hide_border=true&bg_color=1d1420&title_color=ffd84d&text_color=ffa6d5&custom_title=Linguagens" alt="Gráfico das linguagens que mais uso">
+</p>
+
 <h3 align="center">💌 Redes</h3>
 <p align="center">
   <a href="https://instagram.com/itsamanda.dev"><img src="https://img.shields.io/badge/Instagram-ffd84d?style=for-the-badge&logo=instagram&logoColor=1d1420" alt="Instagram"></a>
