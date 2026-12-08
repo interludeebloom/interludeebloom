@@ -36,11 +36,39 @@ Contato:
 instagram   @itsamanda.dev
 tiktok      @itsamanda.dev
 linkedin    linkedin.com/in/amandaweiler
+
+Stacks:
+back-end    Python, C#, SQL
+front-end   JavaScript, React
+dados       PostgreSQL, MySQL
+cloud       AWS, Terraform
+devops      Docker, Linux, Red Hat, GitHub
 ```
 
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,js,react,aws,terraform,docker,linux,redhat,postgres,mysql,github&theme=dark&perline=12" alt="Python, C#, JavaScript, React, AWS, Terraform, Docker, Linux, Red Hat, PostgreSQL, MySQL, GitHub">
+  <b>Back-end</b><br>
+  <img src="https://skillicons.dev/icons?i=python,cs&theme=dark" alt="Back-end">
+</p>
+
+<p align="center">
+  <b>Front-end</b><br>
+  <img src="https://skillicons.dev/icons?i=js,react&theme=dark" alt="Front-end">
+</p>
+
+<p align="center">
+  <b>Dados</b><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="Dados">
+</p>
+
+<p align="center">
+  <b>Cloud</b><br>
+  <img src="https://skillicons.dev/icons?i=aws,terraform&theme=dark" alt="Cloud">
+</p>
+
+<p align="center">
+  <b>DevOps</b><br>
+  <img src="https://skillicons.dev/icons?i=docker,linux,redhat,github&theme=dark" alt="DevOps">
 </p>
 
 <p align="center">
