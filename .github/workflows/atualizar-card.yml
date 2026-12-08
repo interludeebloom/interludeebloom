@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", "assets/ascii_*.txt"]
+    paths: ["scripts/**", "assets/ascii.txt"]
 
 permissions:
   contents: write

@@ -55,12 +55,12 @@ TEMAS = {
     "dark": {
         "fundo": "#161b22", "borda": "#30363d", "texto": "#c9d1d9", "chave": "#ffa657",
         "valor": "#a5d6ff", "pontos": "#616e7f", "add": "#3fb950", "del": "#f85149",
-        "arte": ["#e3b341", "#bb8009", "#7d5a1e"],
+        "arte": ["#bc8cff", "#8957e5", "#6e40c9"],
     },
     "light": {
         "fundo": "#f6f8fa", "borda": "#d0d7de", "texto": "#24292f", "chave": "#953800",
         "valor": "#0a3069", "pontos": "#c2cfde", "add": "#1a7f37", "del": "#cf222e",
-        "arte": ["#4d2d00", "#7d4e00", "#9a6700"],
+        "arte": ["#3c1e70", "#6639ba", "#8250df"],
     },
 }
 
@@ -221,7 +221,7 @@ def svg(tema, linhas, arte):
         f'<rect width="{largura}" height="{altura}" rx="15" fill="{c["fundo"]}" stroke="{c["borda"]}"/>',
         f'<text x="{x_arte}" y="{y_arte}" xml:space="preserve">',
     ]
-    densos, medios = set("@%#"), set("*+=")
+    densos, medios = set("@%"), set("#*+=")
     for i, l in enumerate(arte):
         out.append(f'<tspan x="{x_arte}" y="{y_arte + i * ALTURA_LINHA}">')
         for ch in l:
@@ -246,7 +246,7 @@ def main():
         (RAIZ / "assets" / "stats.json").write_text(json.dumps(st, indent=2) + "\n", encoding="utf-8")
     linhas = montar_linhas(st)
     for tema in TEMAS:
-        arte = (RAIZ / "assets" / f"ascii_{tema}.txt").read_text(encoding="utf-8").rstrip("\n").split("\n")
+        arte = (RAIZ / "assets" / "ascii.txt").read_text(encoding="utf-8").rstrip("\n").split("\n")
         (RAIZ / f"{tema}_mode.svg").write_text(svg(tema, linhas, arte), encoding="utf-8")
     print("Cartões gerados.")
 
