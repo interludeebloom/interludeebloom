@@ -36,13 +36,6 @@ Contato:
 instagram   @itsamanda.dev
 tiktok      @itsamanda.dev
 linkedin    linkedin.com/in/amandaweiler
-
-Stacks:
-back-end    Python, C#, SQL
-front-end   JavaScript, React
-dados       PostgreSQL, MySQL
-cloud       AWS, Terraform
-devops      Docker, Linux, Red Hat, GitHub
 ```
 
 
