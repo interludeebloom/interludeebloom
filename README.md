@@ -19,16 +19,17 @@
  | (x) (-) (+)                           ~/sobre.txt                           |
  |-----------------------------------------------------------------------------|
  |                                                                             |
- | Estudante de Ciência da Computação no CEUB, de Brasília.                    |
- | Curto backend, Engenharia de Dados e Full-Stack, e quero usar               |
- | tecnologia para gerar impacto real na sociedade.                            |
+ | Estudante de Ciência da Computação, do Brasil.                              |
+ | Adoro inovação, hackathons e a comunidade de tecnologia.                    |
+ | Curto inteligência artificial, tecnologia e cloud.                          |
  |                                                                             |
- | Programação competitiva, Iniciação Científica (FAP-DF), tutoria             |
- | de exatas e embaixadora do Bora na Tech?.                                   |
+ | Embaixadora estudantil da AWS e estagiária em DevOps, Cloud e Infra.        |
  | -@interludeebloom                                                           |
  |                                                                             |
- | portfólio: interludeebloom.github.io                                        |
+ | stack:     Python, C#, AWS, Red Hat, Docker, GitHub                         |
+ |                                                                             |
  | linkedin:  linkedin.com/in/amandaweiler                                     |
+ | github:    github.com/interludeebloom                                       |
  | email:     amandaweiler.dev@gmail.com                                       |
  |                                                                             |
  '-----------------------------------------------------------------------------'
