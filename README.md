@@ -61,7 +61,7 @@ linkedin    linkedin.com/in/amandaweiler
 
 <p align="center">
   <b>DevOps</b><br>
-  <img src="https://skillicons.dev/icons?i=docker,linux,redhat,github&theme=dark" alt="DevOps">
+  <img src="https://skillicons.dev/icons?i=docker,linux,redhat,github,grafana&theme=dark" alt="DevOps">
 </p>
 
 <p align="center">
